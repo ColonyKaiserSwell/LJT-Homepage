@@ -9,9 +9,9 @@ url: https://colonykaiserswell.github.io
 baseurl: "/LJT-Homepage"
 repository: "ColonyKaiserSwell/LJT-Homepage"
 
-# Site author (sidebar)
+# Site author (sidebar). Replace images/profile.png with a real photo later if desired.
 author:
-  avatar:
+  avatar: "profile.png"
   name: "Junteng Liu"
   pronouns:
   bio: "First-year Ph.D. candidate in the HKUST NLP Group at HKUST. Research focuses on natural language processing and machine learning."
